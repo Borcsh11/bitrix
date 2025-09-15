@@ -1,0 +1,21 @@
+# Битрикс ядро
+/bitrix/
+/bitrix/modules/
+/bitrix/updates/
+/bitrix/cache/
+/bitrix/managed_cache/
+/bitrix/stack_cache/
+/bitrix/html_pages/
+
+# Пользовательские загрузки
+/upload/
+
+# Служебные файлы
+/.git
+/.idea
+/vendor
+node_modules
+
+# Логи и временные файлы
+*.log
+*.tmp
